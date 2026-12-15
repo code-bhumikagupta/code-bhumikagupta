@@ -1,7 +1,8 @@
 # Hi, I'm Bhumika Gupta 👋
 
 ### 🚀 Aspiring Quantitative Developer | CSE AI/ML Student
-I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I am intensely training to bridge high-performance software engineering with quantitative financial markets.
+
+I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I am focused on bridging high-performance software engineering with quantitative financial markets.
 
 - 🖥️ **Core Focus:** Low-Latency Software Systems & Quantitative Data Engineering
 - 🛠️ **Languages:** C++ (Algorithms & Optimization) | Python (Data Pipelines & Analytics)
@@ -10,22 +11,41 @@ I am a Computer Science Engineering student specializing in Artificial Intellige
 ---
 
 ## 📈 Technical Toolkit
+
 - **Programming Languages:** Modern C++, Python, SQL
-- **Libraries & Frameworks:** Pandas, NumPy, Scikit-Learn, Matplotlib
+- **Libraries & Frameworks:** Pandas, NumPy, Scikit-Learn, Matplotlib, Streamlit, Plotly
 - **Developer Tools:** Git, GitHub, VS Code, Linux Systems
+- **Database:** SQLite
 
 ---
 
-## 📂 Featured Portfolios (Bootcamp Track)
-*   **Stock-Backtesting-Engine (Python):** An automated time-series backtester tracking simulated portfolio cash flows, entry/exit logic, and Sharpe Ratio analytics.
-*   **Options-Pricing-Dashboard (Python):** An engine translating derivative theory models into modular code to compute real-time Option Greeks.
-*   **QuantDev_C++_Practice:** Optimized solutions tracking core data structures, algorithms, and pointer mechanics.
+## 🌟 Featured Projects
+
+### 1. [AURA – Auditable User-Readable Agents](https://github.com/code-bhumikagupta/AURA-Explainable-Trading)
+
+An explainable and auditable paper-trading research application built with Python and Streamlit.
+
+- Implemented SMA 20 and SMA 50 crossover strategy for BUY, SELL, and HOLD signal generation.
+- Developed independent safety checks and simulated order execution with fees and slippage.
+- Built an SQLite-based evidence system to preserve decision records and explanations.
+- Implemented historical replay and JSON evidence export for auditability.
+- Achieved **55 passing automated tests** using Pytest.
+
+**Tech Stack:** Python, Streamlit, Pandas, NumPy, Plotly, SQLite, Pytest.
+
+*Research and demonstration only; uses historical data and simulated trades.*
+
+---
+
+## 📂 Other Portfolio Projects
+- **[QuantDev_C++_Practice](https://github.com/code-bhumikagupta/QuantDev-CPP-DSA):** A daily coding practice repository focused on C++, data structures, algorithms, and quantitative development fundamentals.
 
 ---
 
 ## 🔗 Connect With Me
-- 💼 [LinkedIn](www.linkedin.com/in/bhumika-gupta-b558a72ab) 
-- ✉️ bhumikaguptawork.247@gmail.com
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/bhumika-gupta-b558a72ab)
+- ✉️ **Email:** bhumikaguptawork.247@gmail.com
 
 
 <!--
